@@ -1,0 +1,72 @@
+Character Menu	角色菜单
+Add Character	添加角色
+Load Save Game	读取存档
+Import (BANE)	导入前作（BANE）
+Quit Game	退出游戏
+Review Member	查看队员
+Review Memeber	查看队员
+Dismiss Member	移除队员
+Start New Game	开始新游戏
+Resume Play	继续游戏
+Save and Resume	保存并继续
+Save and Quit	保存并退出
+Quit - NO SAVE	不保存退出
+Wizardry Gold Configuration	巫术黄金版设置
+Sound On	音效
+Music On	音乐
+Audio On	语音
+Save	保存
+Cancel	取消
+Sound Options	声音选项
+Game Difficulty	难度
+Text Delay Settings	文字显示时间
+Combat Delay Settings	战斗显示时间
+Easy	简单
+Medium	普通
+Hard	困难
+File Open	打开文件
+Filename:	文件名：
+Exit	退出
+Are you sure?	确定退出吗？
+&File	文件(&F)
+&Disk Options	存档选项(&D)
+&Configuration	设置(&C)
+&Game Settings	游戏设置(&G)
+&Help	帮助(&H)
+&About	关于(&A)
+&Hint Book	提示手册(&H)
+&Manual	说明书(&M)
+Ma&p	地图(&P)
+Readme	说明
+&Open	打开(&O)
+&Save	保存(&S)
+Save your Game...	保存游戏
+Select a Save Game to load...	选择要读取的存档
+Select a Bane Save Game to load...	选择前作存档
+Please select your Quick Save Game...	选择快速存档
+OK	确定
+Ok	确定
+Boss Key Configuration	快捷隐藏设置
+Please Select Picture	请选择遮挡画面
+The Boss Key is a handy little feature that allows you to hide your screen by pressing the "Ctrl-B" key on your keyboard.	按 Ctrl+B 即可隐藏游戏画面。
+We have include a screen capture utility called WIZCAP that allows you to capture screens shots. Once captured they will appear in the diologue box ->	用 WIZCAP 截图后，可在右侧选择图片。
+About Wizardry Gold	关于巫术黄金版
+Out Of Here!	关闭
+Wizardry Gold	巫术黄金版
+Wizardry Gold Automap	巫术黄金版 · 自动地图
+Windows Version 1.1b	Windows 版 1.1b
+By	制作
+'WIZARDRY GOLD CONCEPT'	巫术黄金版创意
+by Robin Matthews...	Robin Matthews
+Where to contact Sirtech	联系 Sir-Tech
+Technical Support:   1-315-393-6644	技术支持电话  1-315-393-6644
+The Hints Hotline:     1-315-393-6633	游戏提示热线  1-315-393-6633
+Mailing Address:	通信地址
+E-Mail: 	电子邮箱
+Visit our web site:	官方网站
+Error	错误
+There has been an error saving your game. Please try again or save using a different name.	保存失败。请重试，或换一个文件名保存。
+Unable to open Movie	无法打开视频。
+Fatal error! Please refer to your technical support documentation.	游戏遇到严重错误，请查阅技术支持文档。
+Render Error	画面绘制错误
+Render Error!	画面绘制错误
