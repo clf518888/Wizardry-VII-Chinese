@@ -1,0 +1,261 @@
+﻿巫术 7 Gold 对话关键词
+
+在对话框里输入右侧英文，保留空格、连字符和撇号。不同人物知道的事不同，先试一个关键词，再追问相关人物或地点。问候可用 HELLO，打听消息可用 RUMORS，求助用 HELP，告别用 BYE。YES 和 NO 用于确认和拒绝。
+
+常用问法
+你是谁？ YOU
+我们一行人 OUR PARTY
+我们 US
+地图 MAP
+地图碎片 MAPPIECE
+传说 LORE
+鸟 BIRD
+陌生人 STRANGER
+信件 LETTER
+勋章或战利品 TROPHY
+秘密地点 SECRET SCHOOL
+学校 SCHOOL
+金钱 COIN
+金币 GOLD
+一万 10000
+国王 KING
+女王 QUEEN
+魔法师 WIZARD
+刺客 ASSASSIN
+战争 WAR
+毁灭 DESTROY
+命令 ORDER
+计划 PLAN
+复仇 VENGEANCE
+背叛者 BETRAYER
+降临的征兆 SIGN
+
+地名
+新城 NEW CITY
+狄奥尼修斯 DIONYSCEUS
+尼克塔林斯 NYCTALINTH
+奥科格 ORKOGRE
+鼠人遗迹 RATTKIN RUINS
+蒙克哈拉玛 MUNKHARAMA
+天空之城 CITY OF SKY
+乌克皮尔 UKPYR
+巨人之地 GIANTLAND
+女巫 WITCH
+高塔 TOWER
+失落神殿 LOST TEMPLE
+悲伤之海 SEA OF SORROW
+大海 SEA
+地窖岛 ISLE OF CRYPT
+特拉蒙泰恩 TRAMONTAINE
+旧游乐场 FUNHOUSE
+墓地 CEMETERY
+巨龙 DRAGON
+教堂 CHURCH
+旧城 OLD CITY
+荒野 WILDERNESS
+希加迪人 HIGARDI
+艾恩河 EYRN
+河流 RIVER
+米尔米迪恩 MYRMIDEON
+瑟斯敏斯特 THESMINSTER
+修道院 ABBEY
+城堡 CASTLE
+警备署 CONSTABULARY
+边界 BORDER
+领地 DOMAIN
+林中家园 FOREST HOME
+大桥 BRIDGE
+钢索 CABLE
+地下世界 UNDERWORLD
+神殿 TEMPLE
+宫殿 PALACE
+希加迪亚 HIGARDIA
+
+人物与阵营
+杰恩拉 H'JENN-RA
+施里蒂斯 SHRITIS
+克博拉 K'BORRA
+德兰 D'RANG
+亚莫将军 YAMO
+罗丹莱尔克斯 LEWARX
+拉利克 RHALLICK
+格兰特中尉 GRUNTWRAPPER
+乌尔加国王 ULGAR
+加利尔领主 GALIERE
+博里加德队长 BOERIGARD
+巴隆 BARLONE
+拉茨普京 RATSPUTIN
+巧手米克 MICK THE PICK
+柯莉女士 KE-LI
+珍妮特 JAN-ETTE
+玛格娜戴恩 MAGNA DANE
+凯玛斯图兰 KYMAS TURAN
+玄正 XHENG
+肖伯修士 TSHOBER
+薇多米娜 VI DOMINAE
+黑暗贤者 DARK SAVANT
+托克萨德 TORQUESADE
+贤者 SAVANT
+库伊萨卡 KUI'SA-KA
+特兰人 T'RANG
+翁帕尼人 UMPANI
+戴恩人 DANE
+蒙克人 MUNK
+戈恩人 GORN
+鼠人 RATTKIN
+赫拉佐人 HELAZOID
+贝拉 BELA
+邓戈 DUNGORE
+罗萨里安 ROSSARIAN
+帕卢克 PALUKE
+贝尔坎佐 BELCANZOR
+阿尔玛戈特 ALMAGORTE
+托伦戴恩 TOLLEN DANE
+默卡托 MURKATOS
+鲁莱 RULAE
+鲁莱神父 FATHER RULAE
+温德兰 WUNDERLAND
+教授 PROFESSOR
+布莱恩梅斯 BLINDMEIS
+布莱恩梅斯的另一种拼法 BLIENMEIS
+拉祖卡 RAZUKA
+莫泽 MOSER
+莫泽修士 BROTHER MOSER
+伯蒂 BERTIE
+拉茨凯尔 RATSKELL
+索盖姆 SOGHEIM
+布隆巴德格 BROMBADEG
+蒙克哈拉姆 MUNKHARAM
+鼠人法师 RATTKIN MAGI
+卡博姆 KABOMM
+格罗莫 GROMO
+巴尔布拉克 BALBRAK
+赫克托 HECTOR
+
+旅店、商铺和图书馆
+房间 ROOM
+住宿 STAY
+睡觉 SLEEP
+饮品 DRINK
+麦酒 ALE
+阿古斯武器铺 ARMS OF ARGUS
+黑市 BLACK MARKET
+武器 WEAPON
+武装 ARM
+火枪 MUSKET
+铳枪 BLUNDERBUSS
+违禁品 CONTRABAND
+护甲 ARMOR
+囚犯 PRISONER
+魔法 MAGIC
+魔法的另一种拼法 MAGIK
+药剂 POTION
+卷轴 SCROLL
+药粉 POWDER
+书籍 BOOK
+法术 SPELL
+蓝图 BLUEPRINT
+历史 HISTORY
+记录 RECORD
+便条 NOTE
+研究 STUDY
+档案 ARCHIVE
+图书馆 LIBRARY
+圣石 SACRED STONE
+红皮书 RED BOOK
+寓言 FABLE
+茶 TEA
+草药 HERB
+香料 SPICE
+特产 SPECIALTY
+
+祭祀、试炼和天空之城
+戴恩教团 HOUSE OF DANE
+神圣之光 DIVINE LIGHT
+治疗 HEAL
+帮助 HELP
+指引 GUIDANCE
+灵魂 SPIRIT
+灵性 SPIRITUAL
+圣礼 SACRAMENT
+圣道 HOLY PATH
+圣业 HOLY WORK
+雕像 STATUE
+梦境 DREAM
+格兰梅兰奇 GRAN MELANGE
+神圣盟约 HOLY COVENANT
+预言 PROPHECY
+试炼 TRIAL
+兄弟会 FELLOWSHIP
+琼加粉 JONGA
+大神父 HIGH FATHER
+圣言 WORD
+圣瓮 URN
+伟大创造者 GREAT MAKER
+先祖 ANCESTOR
+神圣计划 DIVINE PLAN
+信用额 CREDIT
+伟大试炼 GREAT TEST
+其他来客 OTHERS
+创造者 PHOONZANG
+守护大厅 PRESERVATION
+遗产 LEGACY
+命运 DESTINY
+远征者 CRUSADER
+火箭 ROCKET
+雪橇 SLED
+机器 MACHINE
+旗帜 BANNER
+祖先 FOREFATHER
+花朵 FLOWER
+大丽花 DAHLIA
+
+鼠人、海域和军队
+弓 BOW
+箭 ARROW
+木杆 STICK
+羽毛 FEATHER
+翅膀的毛 WING FUR
+汁液 JUICE
+宝藏 TREASURE
+公会 GUILD
+盗贼 THIEF
+技艺 SKILL
+护符 CHARM
+盲人 BLIND
+意外 ACCIDENT
+脚步声 FOOTSTEP
+首领 BOSS
+反射戒指 REFLEXTION
+危险 DANGER
+海怪 SEA MONSTER
+船 BOAT
+舰船 SHIP
+船只 VESSEL
+游泳 SWIM
+当心 BEWARE
+翁帕尼帝国军 I.U.F.
+司令部 HEADQUARTER
+补给站 SUPPLY DEPOT
+物资 SUPPLIES
+装备 GEAR
+弹药 AMMO
+靶场 FIRING RANGE
+间谍 SPY
+翁帕尼母舰 HORATHA
+特兰穿梭机 NARGISST
+卵 EGG
+星界女主 ASTRAL DOMINAE
+黑船 BLACK SHIP
+代达利斯号 DEDAELIS
+
+终端专用输入
+黑船指挥部 BLACK SHIP COMMAND
+中央安全系统 CENTRAL SECURITY
+主入口 PRIMARY ENTRY
+终端处理器 TERMINAL CPU
+拘禁室 SECURITY CELL
+薇多米娜的人员档案 DOMINA
+黑船主菜单 S 状态，L 日志，F 档案，E 退出
+档案菜单 S 舰船，P 人员，E 退出
+安全菜单 S 状态，C 控制，E 退出
