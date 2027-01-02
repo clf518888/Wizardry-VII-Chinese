@@ -192,7 +192,8 @@ static LRESULT CALLBACK disp_wndproc(HWND h, UINT m, WPARAM w, LPARAM l)
         DispXf x = disp_xf(h);
         if (x.on) {
             int cx = (short)LOWORD(l), cy = (short)HIWORD(l);
-            int gx = x.gx0 + (int)((cx - x.ox) / x.s), gy = x.gy0 + (int)((cy - x.oy) / x.s);
+            int gx = x.gx0 + (cx < x.ox ? -1 : (int)((cx - x.ox + 0.499999) / x.s));
+            int gy = x.gy0 + (cy < x.oy ? -1 : (int)((cy - x.oy + 0.499999) / x.s));
             l = MAKELPARAM((WORD)(short)gx, (WORD)(short)gy);
         }
     } else if (m == WM_SIZE) {
@@ -205,8 +206,9 @@ static void disp_attach(HDC dc)
 {
     HWND h = WindowFromDC(dc);
     if (!h || g_gamewnd || g_disp_h <= 0) return;   /* 最初に描かれたウィンドウだけ */
-    g_gamewnd = h;
     g_oldproc = (WNDPROC)SetWindowLongA(h, GWL_WNDPROC, (LONG)disp_wndproc);
+    if (!g_oldproc) return;
+    g_gamewnd = h;
     InvalidateRect(h, NULL, TRUE);
     mod_log("display: window %p, height %d", h, g_disp_h);
 }
@@ -225,6 +227,7 @@ static void localize_exit(void);
 BOOL WINAPI WinGBitBlt_impl(HDC dst, int xd, int yd, int w, int h, HDC src, int xs, int ys)
 {
     DispXf x;
+    if (src == g_wingdc && xs + w > 628 && ys < 189 && ys + h > 79) localize_exit();
     disp_attach(dst);
     if (g_gamewnd && WindowFromDC(dst) == g_gamewnd) {
         g_have_org = 1;
@@ -237,7 +240,6 @@ BOOL WINAPI WinGBitBlt_impl(HDC dst, int xd, int yd, int w, int h, HDC src, int 
             return StretchBlt(dst, X0, Y0, X1 - X0, Y1 - Y0, src, xs, ys, w, h, SRCCOPY);
         }
     }
-    if (src == g_wingdc && xs + w > 628 && ys < 189 && ys + h > 79) localize_exit();
     return BitBlt(dst, xd, yd, w, h, src, xs, ys, SRCCOPY);
 }
 
@@ -1451,6 +1453,24 @@ static void ui_install(void)
     if (!real_SetDlgItemTextA) real_SetDlgItemTextA = SetDlgItemTextA;
     if (!real_MessageBoxA) real_MessageBoxA = MessageBoxA;
     if (!real_CreateWindowExA) real_CreateWindowExA = CreateWindowExA;
+    /* 拡大表示: 描画とマウスカーソル移動 */
+    real_StretchDIBits = (StretchDIBits_t)patch_iat("GDI32.dll", "StretchDIBits", hk_StretchDIBits);
+    real_PatBlt = (PatBlt_t)patch_iat("GDI32.dll", "PatBlt", hk_PatBlt);
+    real_SetCursorPos = (SetCursorPos_t)patch_iat("USER32.dll", "SetCursorPos", hk_SetCursorPos);
+    if (!real_StretchDIBits) real_StretchDIBits = StretchDIBits;
+    if (!real_PatBlt) real_PatBlt = PatBlt;
+    if (!real_SetCursorPos) real_SetCursorPos = SetCursorPos;
+    real_MoveWindow = (MoveWindow_t)patch_iat("USER32.dll", "MoveWindow", hk_MoveWindow);
+    real_SetWindowPos = (SetWindowPos_t)patch_iat("USER32.dll", "SetWindowPos", hk_SetWindowPos);
+    if (!real_MoveWindow) real_MoveWindow = MoveWindow;
+    if (!real_SetWindowPos) real_SetWindowPos = SetWindowPos;
+    real_mciSendCommandA = (mciSendCommandA_t)patch_iat("WINMM.dll", "mciSendCommandA", hk_mciSendCommandA);
+    real_mciSendStringA = (mciSendStringA_t)patch_iat("WINMM.dll", "mciSendStringA", hk_mciSendStringA);
+    if (!real_mciSendCommandA || !real_mciSendStringA) {
+        HMODULE wm = GetModuleHandleA("winmm.dll");
+        if (!real_mciSendCommandA) real_mciSendCommandA = (mciSendCommandA_t)GetProcAddress(wm, "mciSendCommandA");
+        if (!real_mciSendStringA) real_mciSendStringA = (mciSendStringA_t)GetProcAddress(wm, "mciSendStringA");
+    }
     /* WinG より先にメインウィンドウが作られている場合に備え、既存のウィンドウのメニューも訳す */
     EnumWindows(ui_existing_window, 0);
 }
